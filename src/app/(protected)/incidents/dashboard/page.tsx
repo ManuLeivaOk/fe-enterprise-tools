@@ -3,13 +3,12 @@
 import React from "react";
 import { 
   BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, 
-  LineChart, Line, PieChart, Pie, Cell, Legend 
-} from "recharts";
+  LineChart, Line, PieChart, Pie, Cell} from "recharts";
 import { 
   TrendingUp, AlertTriangle, CheckCircle2, Clock, 
   MapPin, Zap, ArrowUpRight, ArrowDownRight 
 } from "lucide-react";
-import { cn } from "@/app/lib/utils";
+import { cn } from "../../../../lib/utils";
 
 // --- DATOS MOCK PARA GRÁFICOS ---
 const INCIDENTS_BY_DAY = [

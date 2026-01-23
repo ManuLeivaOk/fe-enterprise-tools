@@ -1,13 +1,13 @@
 "use client";
 
-import React, { useState } from "react";
+import  { useState } from "react";
 import { 
-  User, Shield, Award, Calendar, 
-  AlertTriangle, FileText, Download,
+  User,  Award, Calendar, 
+  AlertTriangle, Download,
   ExternalLink, Mail, Phone, MapPin,
-  Clock, CheckCircle2
+ CheckCircle2
 } from "lucide-react";
-import { cn } from "@/app/lib/utils";
+import { cn } from "../../../../lib/utils";
 
 export default function EmployeeFile() {
   const [activeTab, setActiveTab] = useState("Capacitaciones");

@@ -1,21 +1,11 @@
 'use client'
-
-import React, { useState } from 'react'
 import {
   Star,
   Target,
-  TrendingUp,
   MessageSquare,
-  ChevronRight,
   Plus,
-  Award,
-  Briefcase,
-  ThumbsUp,
   Zap,
-  HelpCircle,
 } from 'lucide-react'
-import { cn } from '@/app/lib/utils'
-// Si usas recharts para el gráfico de radar:
 import {
   Radar,
   RadarChart,
@@ -23,6 +13,7 @@ import {
   PolarAngleAxis,
   ResponsiveContainer,
 } from 'recharts'
+import { cn } from '../../../../lib/utils'
 
 const PERFORMANCE_DATA = [
   { subject: 'Seguridad', A: 100, fullMark: 100 },

@@ -1,18 +1,16 @@
 "use client";
 
-import React, { useState } from "react";
+import  { useState } from "react";
 import { 
   Palmtree, 
   Calendar as CalendarIcon, 
   CheckCircle2, 
   Clock, 
   XCircle, 
-  ChevronLeft, 
   ChevronRight,
-  Filter,
   UserCheck
 } from "lucide-react";
-import { cn } from "@/app/lib/utils";
+import { cn } from "../../../../lib/utils";
 
 const MOCK_VACATIONS = [
   { id: 1, name: "Carlos Fontana", sector: "Planta A", start: "2024-06-01", end: "2024-06-15", days: 14, status: "Aprobado" },

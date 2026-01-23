@@ -1,11 +1,11 @@
 "use client";
 
-import React, { useState } from "react";
+import { useState } from "react";
 import { 
   X, Calendar, Clock, FileText, Upload, 
-  AlertCircle, CheckCircle2, ChevronRight 
+  AlertCircle, CheckCircle2, 
 } from "lucide-react";
-import { cn } from "@/app/lib/utils";
+import { cn } from "../../lib/utils";
 
 export default function NovedadForm({ employee, isOpen, onClose }: any) {
   const [type, setType] = useState("Ausencia");

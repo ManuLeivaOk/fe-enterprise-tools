@@ -1,10 +1,8 @@
 "use client";
 
-import React from "react";
 import { ChevronLeft, ChevronRight, Info } from "lucide-react";
-import { cn } from "@/app/lib/utils";
+import { cn } from "../../../../../lib/utils";
 
-// Mock de datos: Personas y sus rangos de vacaciones en Junio
 const GANTT_DATA = [
   { id: 1, name: "Carlos Fontana", sector: "Planta A", start: 1, end: 12, status: "aprobado" },
   { id: 2, name: "Lucía Méndez", sector: "Logística", start: 10, end: 20, status: "pendiente" },

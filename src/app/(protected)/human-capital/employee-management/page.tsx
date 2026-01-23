@@ -8,15 +8,11 @@ import {
   Filter,
   Clock,
   CalendarX,
-  CheckCircle,
-  MoreVertical,
-  Mail,
-  Phone,
   MapPin,
 } from 'lucide-react'
-import { cn } from '@/app/lib/utils'
 import { RoleGuard } from '../../../../components/auth/RoleGuard'
 import NovedadForm from '../../../../components/human-capital/NovedadForm'
+import { cn } from '../../../../lib/utils'
 
 const MOCK_EMPLOYEES = [
   {

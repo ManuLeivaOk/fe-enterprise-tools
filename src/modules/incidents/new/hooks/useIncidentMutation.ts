@@ -2,10 +2,10 @@ import { useState, useCallback } from 'react'
 import { apiService, CustomApiError } from '../../../../lib/api.service'
 
 interface CreateIncidentDTO {
-  branch: string
-  sector: string
+  branchId: string
+  sectorId: string
   occurredAt: string
-  type: string
+  typeId: string
   severity: string
   description: string
   supervisor: string

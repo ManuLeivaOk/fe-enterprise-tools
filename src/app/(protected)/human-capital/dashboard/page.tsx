@@ -5,7 +5,7 @@ import {
   BarChart3, TrendingUp, Users2, CalendarCheck, 
   ArrowUpRight, ArrowDownRight, AlertTriangle, ChevronRight 
 } from "lucide-react";
-import { cn } from "@/app/lib/utils";
+import { cn } from "../../../../lib/utils";
 
 // Mock de datos para las gráficas (Simulando una semana)
 const WEEKLY_STATS = [
